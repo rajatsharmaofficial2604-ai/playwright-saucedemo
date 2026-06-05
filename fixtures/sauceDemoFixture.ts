@@ -1,5 +1,5 @@
 import { test as base } from '@playwright/test';
-import { SauceDemoLibrary } from '../libraries/sauceDemoLibrary';
+import { SauceDemoLibrary } from '../libraries/SauceDemoLibrary';
 
 type SauceDemoFixtures = {
   sauceDemo: SauceDemoLibrary;
